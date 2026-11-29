@@ -42,10 +42,10 @@ VINEGAR_REPORT = "vinegar_dist_report.json"
 # UOV-based schemes and the root each one's result tree lives under. The data
 # lives in the per-scheme repos, so these are absolute paths.
 SCHEMES = [
-    ("MAYO",        "/home/siddhesh/Desktop/test_qemu/tests_mayo"),
-    ("MAYO-round3", "/home/siddhesh/Desktop/MAYO-C_Round3/MAYO-C/llvm/test_mayo"),
-    ("SNOVA",       "/home/siddhesh/Desktop/SNOVA_LLVM/SNOVA/llvm/test_snova"),
-    ("QR-UOV",      "/home/siddhesh/Desktop/QRUOV_LLVM/round2/llvm/test_qruov"),
+    ("mayo (round2)",        "/home/siddhesh/Desktop/test_qemu/tests_mayo"),
+    ("mayo (round3)", "/home/siddhesh/Desktop/MAYO-C_Round3/MAYO-C/llvm/test_mayo"),
+    ("snova",       "/home/siddhesh/Desktop/SNOVA_LLVM/SNOVA/llvm/test_snova"),
+    ("qruov",      "/home/siddhesh/Desktop/QRUOV_LLVM/round2/llvm/test_qruov"),
 ]
 
 # Per-scheme categorical palette: each scheme gets one colour, reused across
@@ -53,15 +53,15 @@ SCHEMES = [
 # Palette shared with reports/timings/summarize_timings.py so a scheme keeps
 # the same colour across the timing and fault plots.
 SCHEME_COLORS = {
-    "MAYO":        "#1baf7a",  # green  (round 2)
-    "MAYO-round3": "#eda100",  # yellow (round 3)
-    "SNOVA":       "#e87ba4",  # pink
-    "QR-UOV":      "#6250d6",  # purple
+    "mayo (round2)":        "#579F99",  # green  (round 2)
+    "mayo (round3)": "#D9A441",  # yellow (round 3)
+    "snova":       "#C9828D",  # pink
+    "qruov":      "#7886A8",  # purple
 }
 COLOR_GRID = "#d9d8d2"
 COLOR_TEXT = "#0b0b0b"
 COLOR_TEXT_MUTED = "#52514e"
-COLOR_BG = "#fcfcfb"
+COLOR_BG = "#ffffff"
 
 
 def find_reports(root, name):
@@ -186,7 +186,7 @@ def _test_panel(ax, title, blocks, matplotlib):
             # successive segments lighten so boundaries read within one bar
             t = 0.0 if n == 1 else 0.45 * idx / (n - 1)
             ax.barh(yi, cnt, left=left, height=0.6, color=_shade(base, t),
-                    edgecolor=COLOR_BG, linewidth=1.2, zorder=3)
+                    edgecolor="black", linewidth=1.4, zorder=3)
             # label the segment with its function + count when it is wide enough
             if cnt >= 0.14 * xmax:
                 ax.text(left + cnt / 2, yi, f"{fn}\n({cnt})", ha="center",
@@ -241,7 +241,8 @@ def plot(results, out_path):
     # One shared scheme-colour legend for the whole figure.
     present = [l for l, _ in SCHEMES
                if any(b["scheme"] == l for b in weak_blocks + vin_blocks)]
-    handles = [Patch(facecolor=SCHEME_COLORS[l], label=l) for l in present]
+    handles = [Patch(facecolor=SCHEME_COLORS[l], label=l,
+                     edgecolor="black", linewidth=1) for l in present]
     if handles:
         fig.legend(handles=handles, loc="upper right", frameon=False,
                    fontsize=8.5, labelcolor=COLOR_TEXT_MUTED,

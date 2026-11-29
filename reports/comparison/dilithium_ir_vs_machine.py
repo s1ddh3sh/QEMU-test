@@ -290,19 +290,19 @@ def timing_tables(data):
 # Plots
 # --------------------------------------------------------------------------
 def plot_translation_by_build(tbb, path):
-    fig, ax = plt.subplots(figsize=(7.5, 5))
+    fig, ax = plt.subplots(figsize=(6.5, 5))
     x = range(len(BUILDS))
     yes = [tbb[b]["yes"] for b in BUILDS]
     no = [tbb[b]["no"] for b in BUILDS]
     none = [tbb[b]["none"] for b in BUILDS]
     total = tbb[BUILDS[0]]["swept"]
 
-    b1 = ax.bar(x, yes, color=C_BLUE, label="translates (same test fires)", width=0.6)
-    b2 = ax.bar(x, no, bottom=yes, color=C_ORANGE,
-                label="does not translate", width=0.6)
+    b1 = ax.bar(x, yes, color="#414D5C", label="translates (same test fires)", width=0.5, edgecolor="black", linewidth=1)
+    b2 = ax.bar(x, no, bottom=yes, color="#78879B",
+                label="does not translate", width=0.5, edgecolor="black", linewidth=1)
     bot2 = [i + j for i, j in zip(yes, no)]
-    ax.bar(x, none, bottom=bot2, color=C_GREY,
-           label="no machine instruction left to skip", width=0.6)
+    ax.bar(x, none, bottom=bot2, color="#B8C0CC",
+           label="no machine instruction left to skip", width=0.5, edgecolor="black", linewidth=1)
 
     # direct labels on the "translates" segment, with % of total
     for i, b in enumerate(BUILDS):
@@ -319,10 +319,10 @@ def plot_translation_by_build(tbb, path):
     ax.set_xticks(list(x))
     ax.set_xticklabels([f"{b}" for b in BUILDS])
     ax.set_ylabel(f"IR findings (out of {total})")
-    ax.set_xlabel("machine build (all compiled from the same llvm)")
-    ax.set_title("Do IR findings survive as machine-instruction skips?")
+    ax.set_xlabel("Dilithium compiled at different opt levels)")
+    ax.set_title("Do IR-based faults translate as machine instructions?")
     ax.legend(frameon=False, loc="upper right", fontsize=9)
-    ax.set_ylim(0, total * 1.12)
+    ax.set_ylim(0, 50)
     ax.grid(axis="x", visible=False)
     _finish(fig, path)
 

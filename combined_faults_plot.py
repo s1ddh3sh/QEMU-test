@@ -129,7 +129,7 @@ def _mpl():
 
 
 def plot_combined_detection(data, out_path):
-    """Grouped horizontal bars: one group per scheme, one bar per test
+    """Grouped vertical bars: one group per scheme, one bar per test
     (ineffective/correction/direct leak). Each bar = detected (hue) + timeout
     (hatched grey) over a faint 'faults tested' track, labelled detected/tested."""
     plt = _mpl()
@@ -139,50 +139,51 @@ def plot_combined_detection(data, out_path):
 
     n = len(labels)
     max_total = max((tt[t][2] for tt in totals for t in tests), default=1) or 1
-    bar_h = 0.80 / len(tests)
-    fig_h = max(3.5, 0.52 * len(tests) * n + 1.6)
-    fig, ax = plt.subplots(figsize=(11, fig_h), dpi=150)
-    fig.patch.set_facecolor("#fcfcfb")
-    ax.set_facecolor("#fcfcfb")
+    bar_w = 0.80 / len(tests)
+    fig_w = max(7.0, 0.52 * len(tests) * n + 1.6)
+    fig, ax = plt.subplots(figsize=(fig_w, 6), dpi=150)
+    fig.patch.set_facecolor("#ffffff")
+    ax.set_facecolor("#ffffff")
 
-    y = range(n)
+    x = range(n)
     for k, t in enumerate(tests):
-        offset = (k - (len(tests) - 1) / 2) * (bar_h + 0.015)
-        pos = [i + offset for i in y]
+        offset = (k - (len(tests) - 1) / 2) * (bar_w + 0.015)
+        pos = [i + offset for i in x]
         hit = [totals[i][t][0] for i in range(n)]
         to = [totals[i][t][1] for i in range(n)]
         tot = [totals[i][t][2] for i in range(n)]
-        ax.barh(pos, tot, height=bar_h, color=gt.COLOR_GRID, alpha=0.55, zorder=2,
-                label="faults tested" if k == 0 else None)
-        ax.barh(pos, hit, height=bar_h, color=gt.TEST_COLORS[t], zorder=3,
-                label=f"{gt.TEST_LABELS[t]} test")
-        ax.barh(pos, to, left=hit, height=bar_h, color=gt.COLOR_TIMEOUT,
-                hatch="///", edgecolor="#fcfcfb", linewidth=0, zorder=3,
-                label="timeout" if k == 0 else None)
+        ax.bar(pos, tot, width=bar_w, color=gt.COLOR_GRID, alpha=0.55, zorder=2,
+               edgecolor="black", linewidth=1,
+               label="faults tested" if k == 0 else None)
+        ax.bar(pos, hit, width=bar_w, color=gt.TEST_COLORS[t], zorder=3,
+               edgecolor="black", linewidth=1,
+               label=f"{gt.TEST_LABELS[t]} test")
+        ax.bar(pos, to, bottom=hit, width=bar_w, color=gt.COLOR_TIMEOUT,
+               hatch="///", edgecolor="black", linewidth=1, zorder=3,
+               label="timeout" if k == 0 else None)
         for i in range(n):
             if tot[i] == 0:
                 continue
             pct = 100.0 * hit[i] / tot[i]
             lab = f"{hit[i]}/{tot[i]} ({pct:.0f}%)" + (f" +{to[i]} TO" if to[i] else "")
-            ax.text(tot[i] + 0.01 * max_total, i + offset, lab, va="center",
-                    ha="left", fontsize=7.5, color=gt.COLOR_TEXT_MUTED)
+            ax.text(i + offset, tot[i] + 0.01 * max_total, lab, ha="center",
+                    va="bottom", fontsize=7.5, rotation=90, color=gt.COLOR_TEXT_MUTED)
 
-    ax.set_yticks(list(y))
-    ax.set_yticklabels(labels, fontsize=10, color=gt.COLOR_TEXT)
-    ax.invert_yaxis()
-    ax.set_xlim(0, max_total * 1.32)
-    ax.set_xlabel("number of faults  (bar = leak DETECTED, hatched = timed out, "
-                  "faint track = tested)", fontsize=9, color=gt.COLOR_TEXT_MUTED)
-    ax.set_title("Fault-leakage detections per scheme\n"
-                 "(distinct faults, OR'd across every result source)",
-                 fontsize=12, color=gt.COLOR_TEXT, loc="left", pad=12)
-    ax.grid(axis="x", color=gt.COLOR_GRID, linewidth=0.7, zorder=0)
+    ax.set_xticks(list(x))
+    ax.set_xticklabels(labels, fontsize=12, color=gt.COLOR_TEXT,
+                       rotation=0)
+    ax.set_ylim(0, max_total * 1.32)
+    ax.set_ylabel("Number of Faults", fontsize=9, color=gt.COLOR_TEXT_MUTED)
+    ax.set_title("Generic Tests detection per scheme\n"
+                 "(distinct faults across every result source)",
+                 fontsize=13, color=gt.COLOR_TEXT, pad=12)
+    ax.grid(axis="y", color=gt.COLOR_GRID, linewidth=0.7, zorder=0)
     ax.set_axisbelow(True)
     for spine in ("top", "right", "left"):
         ax.spines[spine].set_visible(False)
     ax.spines["bottom"].set_color(gt.COLOR_GRID)
     ax.tick_params(left=False, bottom=False)
-    ax.legend(loc="lower right", frameon=False, fontsize=9, labelcolor=gt.COLOR_TEXT_MUTED)
+    ax.legend(loc="upper left", frameon=False, fontsize=9, labelcolor=gt.COLOR_TEXT_MUTED)
     fig.tight_layout()
     fig.savefig(out_path, facecolor=fig.get_facecolor())
     plt.close(fig)

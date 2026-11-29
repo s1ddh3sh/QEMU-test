@@ -80,9 +80,9 @@ FIELDNAMES = ["scheme", "function", "fault", "source", "test", "detected", "deta
 # the project's dataviz palette: slot-1 blue / slot-2 orange for the
 # ineffective/correction series identity, status-critical red used only for
 # the scalar "faults with NO leak detected by either test" callout.
-COLOR_INEFFECTIVE = "#2a78d6"   # categorical slot 1 (blue)
-COLOR_CORRECTION = "#eb6834"    # categorical slot 2 (orange)
-COLOR_DIRECT = "#1baf7a"        # categorical slot 3 (aqua)
+COLOR_INEFFECTIVE = "#795477"   # categorical slot 1 (blue)
+COLOR_CORRECTION = "#B08BAD"    # categorical slot 2 (orange)
+COLOR_DIRECT = "#D8C4D8"        # categorical slot 3 (aqua)
 COLOR_UNDETECTED = "#d03b3b"    # status critical (used sparingly, labeled)
 COLOR_TIMEOUT = "#9a9a94"       # neutral grey: "no verdict", not good/bad
 COLOR_GRID = "#d9d8d2"
