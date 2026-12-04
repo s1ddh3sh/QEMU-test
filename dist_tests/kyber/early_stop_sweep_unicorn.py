@@ -4,9 +4,11 @@ early_stop_sweep_unicorn.py (Kyber, Unicorn backend) — incrementally
 collect (or reuse already-collected) correct/faulty trials for increasing
 secret values sv = 0, 1, 2, ..., and STOP as soon as the requested test(s)
 (ineffective and/or correction) have found at least one witness -- i.e.
-an (s1, s2) pair with d1 != d2 (ineffective) or, for correction, an s for
-which  y1 = y2 xor alpha  holds for ALL swept public backgrounds p (see
---seeds), at ANY output position.
+an (s1, s2) pair with d1 != d2 (ineffective) or, for correction, two
+secret values whose Delta is a NONZERO constant across ALL swept public
+backgrounds p (see --seeds) and ephemeral draws, but with DIFFERENT
+constants (alpha1 != alpha2 -- the correction depends on the secret), at
+ANY output position.
 
 This is the SAME orchestrator as dist_and_test.py, with exactly one
 substantive change: it collects trials via collect_dist_unicorn.py's
@@ -89,6 +91,7 @@ from collect_dist_unicorn import run_one, RunFailed, RunTimeout  # noqa: E402  (
 # sys.path and exports --kyber-k before importing this).
 from dist_tests.kyber.setup.distributions_unicorn import infer_field_mod, domain_values, range_values  # noqa: E402
 from dist_tests.common.ineffective import IneffectiveTracker  # noqa: E402
+from dist_tests.common.correction import CorrectionTracker  # noqa: E402
 from ineffective_kyber import (              # noqa: E402  (unmodified)
     decode_words,
     get_buffer,
@@ -158,8 +161,9 @@ def main():
                          "(only with --eph-secret; otherwise J = 1). The "
                          "ineffective test requires s1 ineffective and s2 "
                          "effective on all J draws for every public seed; "
-                         "the correction test requires the same alpha on "
-                         "every (p, r). Draw j > 0 of a seed is stored in "
+                         "the correction test requires each witnessing "
+                         "secret's alpha constant on every (p, r), with the "
+                         "two secrets' constants differing. Draw j > 0 of a seed is stored in "
                          "<seed dir>/eph<j>/. Default: %(default)s")
     ap.add_argument("--secret-buf", required=True)
     ap.add_argument("--secret-pos", type=int, required=True)
@@ -189,7 +193,8 @@ def main():
     ap.add_argument(
         "--seeds", type=int, nargs="+", default=None,
         help="public-background seeds p used by the CORRECTION test "
-             "(exists alpha != 0, s: for all p, y1 = y2 xor alpha). Default: "
+             "(exists s1,s2,alpha1,alpha2 != 0: for all p,r Delta(s1)=alpha1, "
+             "Delta(s2)=alpha2, alpha1 != alpha2). Default: "
              "just --seed, which makes 'for all p' vacuous -- pass >= 2. "
              "The first seed (or --seed if --seeds is omitted) is also "
              "the one used by the ineffective test and stores its files "
@@ -269,9 +274,10 @@ def main():
               "vacuous (one ephemeral draw).", file=sys.stderr)
     grid = [(p, j) for p in seeds for j in range(n_eph)]   # seed-major
     ineff_tracker = IneffectiveTracker(active_len_words, len(seeds))
+    corr_tracker = CorrectionTracker(active_len_words)
 
     ineffective_hit = None  # (pos, [(sv_ineffective, sv_effective), ...])
-    correction_hit = None   # (pos, sv, alpha)
+    correction_hit = None   # (pos, s1, alpha1, s2, alpha2)
 
     n_collected = 0
     n_reused = 0
@@ -364,19 +370,23 @@ def main():
                                   f"s2={b} (effective)"
                                   for p, (a, b) in zip(seeds, wit)))
 
-        for pos in range(n_pos):
-            if want_correction and correction_hit is None:
-                # exists alpha, s: for all r, p: y1 = y2 xor alpha, i.e.
-                # Delta(s) is the same value alpha on every (p, r) of the grid.
-                alpha = int(deltas[0][pos])
-                # alpha != 0: alpha == 0 means y1 == y2 (position
-                # unaffected by the fault) -- a false positive.
-                if alpha != 0 and all(int(d[pos]) == alpha for d in deltas):
-                    correction_hit = (pos, sval, alpha)
-                    print(f"[+] CORRECTION hit at pos {pos}: "
-                          f"s={sval}, alpha={alpha} constant across "
-                          f"{len(seeds)} public backgrounds (seeds={seeds}) "
-                          f"x {n_eph} ephemeral draw(s)")
+        if want_correction and correction_hit is None:
+            # exists s1,s2,alpha1,alpha2: forall r,p Delta(s1)=alpha1 and
+            # Delta(s2)=alpha2, both nonzero and alpha1 != alpha2 -- the
+            # fault's constant divergence DEPENDS on the secret. Feed this
+            # secret value's Delta over all B=K*J backgrounds (clamped to the
+            # real decoded length n_pos); the tracker fires when a second
+            # secret's constant nonzero alpha disagrees with an earlier one.
+            corr_tracker.update(sval, np.stack([d[:n_pos] for d in deltas]))
+            h = corr_tracker.hit()
+            if h is not None:
+                pos, s1, a1, s2, a2 = h
+                correction_hit = h
+                print(f"[+] CORRECTION hit at pos {pos}: Delta is a constant "
+                      f"nonzero alpha across {len(seeds)} public seed(s) "
+                      f"{seeds} x {n_eph} ephemeral draw(s), but the constant "
+                      f"depends on the secret: s1={s1} (alpha1={a1}) vs "
+                      f"s2={s2} (alpha2={a2})")
 
         found = []
         if want_ineffective:
@@ -413,13 +423,14 @@ def main():
                   "in range swept")
     if want_correction:
         if correction_hit:
-            pos, sv, alpha = correction_hit
+            pos, s1, a1, s2, a2 = correction_hit
             print(f"[RESULT] correction test: SATISFIED at pos {pos} "
-                  f"(s={sv}, alpha={alpha}: y1 = y2 xor alpha for all "
-                  f"{len(seeds)} swept p x {n_eph} ephemeral draw(s))")
+                  f"(secret-dependent constant: s1={s1} alpha1={a1} vs "
+                  f"s2={s2} alpha2={a2}, each a nonzero Delta constant over "
+                  f"all {len(seeds)} swept p x {n_eph} ephemeral draw(s))")
         else:
-            print("[RESULT] correction test: no (s, alpha) with constant "
-                  "Delta across p found in range swept")
+            print("[RESULT] correction test: no two secrets with differing "
+                  "constant nonzero Delta found in range swept")
 
 
 if __name__ == "__main__":

@@ -4,18 +4,26 @@ correction_dilithium.py (single-background mode)
 
 Correction-fault query, paired-sweep design:
 
-    y1 = f_correct(s, p),  y2 = f_faulty(s, p),  Delta(s) = y1 xor y2
+    y1 = f_correct(s, p),  y2 = f_faulty(s, p),  Delta(s) = y1 (xor|mod-sub) y2
 
-    H0: exists alpha such that Delta(s) = alpha for every s
-        (a single, secret-independent additive correction -- no leakage)
-    H1: Delta(s1) != Delta(s2) for some pair (s1, s2)
-        (the divergence value itself depends on the secret -- correction
-        fault detected)
+    exists s1, s2, alpha1, alpha2  such that  for all r, p:
+        Delta(s1) = alpha1  and  Delta(s2) = alpha2  and
+        alpha1 != 0  and  alpha2 != 0  and  alpha1 != alpha2
 
-For a single shared background p, this is DESCRIPTIVE, not a hypothesis
-test (one observation per pair, no p-value) -- it reports, per output
-position, how many of the ordered (s1, s2) pairs show Delta(s1) !=
-Delta(s2).
+i.e. the fault's divergence Delta(s) is a NONZERO constant across every
+background (p, r) for two secret values, but the constant DIFFERS between
+them -- so the constant leaks the secret (correction fault detected). Each
+--dist-dir is one single-background secret sweep (correct_sv*.json /
+faulty_sv*.json); pass the grid of every public seed x every ephemeral
+draw. With a single --dist-dir "for all p" is vacuous.
+
+This strengthens the previous query (per-position Delta(s1) != Delta(s2)
+on one background), which did not require Delta to be a constant across
+backgrounds and so could fire on a divergence that merely varies with the
+ephemeral randomness. See dist_tests/common/correction.py. It is
+DESCRIPTIVE, not a hypothesis test (no p-value) -- it reports, per output
+position, how many unordered (s1, s2) pairs are both a constant nonzero
+alpha with alpha1 != alpha2.
 
 Dilithium-specific notes (vs. the Kyber version this was adapted from):
 
@@ -69,8 +77,12 @@ import json
 import os
 import re
 import struct
+import sys
 
 import numpy as np
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))
+from dist_tests.common.correction import analyse  # noqa: E402
 
 DILITHIUM_Q = 8380417
 
@@ -160,7 +172,9 @@ def load_sweep(dist_dir, out_buf, active_len_bytes, out_word_size,
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--dist-dir", required=True)
+    ap.add_argument("--dist-dir", required=True, nargs="+",
+                    help="one sweep directory per background (public seed p, "
+                         "eph draw r); pass >= 2 so 'for all p' is not vacuous")
     ap.add_argument("--out-buf", required=True)
     ap.add_argument(
         "--active-len", type=int, required=True,
@@ -189,13 +203,18 @@ def main():
     ap.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
 
-    delta = load_sweep(args.dist_dir, args.out_buf, args.active_len,
-                        args.out_word_size, args.diff_mode, args.modulus)
-    secret_values = sorted(delta.keys())
+    if len(args.dist_dir) < 2:
+        print("[!] only one --dist-dir (one public background p): "
+              "'for all p' is vacuous, every constant trivially qualifies.")
+    sweeps = [load_sweep(d, args.out_buf, args.active_len, args.out_word_size,
+                         args.diff_mode, args.modulus) for d in args.dist_dir]
+    secret_values = sorted(set.intersection(*(set(w) for w in sweeps)))
     if len(secret_values) < 2:
-        raise RuntimeError(f"only {len(secret_values)} secret values found in {args.dist_dir}")
+        raise RuntimeError(f"only {len(secret_values)} secret values common "
+                           f"to all --dist-dir")
 
-    print(f"[i] loaded {len(secret_values)} secret values (single shared background p)")
+    print(f"[i] loaded {len(secret_values)} secret values x {len(sweeps)} "
+          f"backgrounds (public seed x ephemeral draw)")
 
     # Safety clamp: --active-len (bytes) converts to a WORD count via
     # --out-word-size, which can still exceed the OUTPUT buffer's true
@@ -204,7 +223,7 @@ def main():
     # length, not the raw converted --active-len, to bound the position
     # loop.
     active_len_words = args.active_len // args.out_word_size
-    out_len = min(len(v) for v in delta.values())
+    out_len = min(len(w[sv]) for w in sweeps for sv in secret_values)
     safe_len = min(active_len_words, out_len)
     if safe_len < active_len_words:
         print(
@@ -214,28 +233,40 @@ def main():
             f"clamping position loop to {safe_len}."
         )
 
-    pairs = [(a, b) for a in secret_values for b in secret_values if a != b]
-    print(f"[i] {len(pairs)} ordered (s1,s2) pairs "
-          f"({len(secret_values)}*{len(secret_values)-1})")
+    # deltas[b, s, pos] = Delta of secret_values[s] on background b at pos.
+    deltas = np.stack([np.stack([sweeps[b][sv][:safe_len] for sv in secret_values])
+                       for b in range(len(sweeps))])          # (B, S, P)
+    n_pairs, leak, alpha, valid = analyse(deltas)
+    S = len(secret_values)
+    total = S * (S - 1) // 2
+    print(f"[i] {total} unordered (s1,s2) pairs")
 
     for pos in range(safe_len):
-        disagree = []
-        for s1, s2 in pairs:
-            d1 = int(delta[s1][pos])
-            d2 = int(delta[s2][pos])
-            if d1 != d2:
-                disagree.append((s1, s2, d1, d2))
-
-        if args.verbose or disagree:
-            print("=" * 75)
-            print(f"pos {pos}: {len(disagree)}/{len(pairs)} pairs disagree "
-                  f"(Delta(s1) != Delta(s2))")
-            if disagree:
-                for s1, s2, d1, d2 in disagree[:10]:
-                    print(f"    s1={s1} (Delta={d1}) vs s2={s2} (Delta={d2})")
-                if len(disagree) > 10:
-                    print(f"    ... and {len(disagree) - 10} more")
-            print("=" * 75)
+        if not (args.verbose or leak[pos]):
+            continue
+        print("=" * 75)
+        # "pos N: X/Y pairs disagree" is parsed by generic_tests_plot.py
+        # (X > 0 anywhere in the file == detection).
+        print(f"pos {pos}: {int(n_pairs[pos])}/{total} pairs disagree "
+              f"(constant nonzero alpha, alpha1 != alpha2)")
+        if leak[pos]:
+            wit = [(secret_values[i], int(alpha[i, pos]))
+                   for i in range(S) if valid[i, pos]]
+            shown = 0
+            for a_i in range(len(wit)):
+                for b_i in range(a_i + 1, len(wit)):
+                    s1, a1 = wit[a_i]
+                    s2, a2 = wit[b_i]
+                    if a1 != a2:
+                        print(f"    s1={s1} (alpha1={a1}) vs s2={s2} (alpha2={a2})")
+                        shown += 1
+                        if shown >= 10:
+                            break
+                if shown >= 10:
+                    break
+            if n_pairs[pos] > shown:
+                print(f"    ... and {int(n_pairs[pos]) - shown} more")
+        print("=" * 75)
 
 
 if __name__ == "__main__":
