@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Scan every UOV-based scheme (MAYO, MAYO-round3, SNOVA, QR-UOV) for its two
+Scan every UOV-based scheme (UOV, MAYO, SNOVA, QR-UOV) for its two
 scheme-specific fault reports and plot both per function, one panel per scheme:
 
   1. weak-system (linearity) faults -- weak_system_*_report.json with
@@ -42,8 +42,8 @@ VINEGAR_REPORT = "vinegar_dist_report.json"
 # UOV-based schemes and the root each one's result tree lives under. The data
 # lives in the per-scheme repos, so these are absolute paths.
 SCHEMES = [
-    ("mayo (round2)",        "/home/siddhesh/Desktop/test_qemu/tests_mayo"),
-    ("mayo (round3)", "/home/siddhesh/Desktop/MAYO-C_Round3/MAYO-C/llvm/test_mayo"),
+    ("uov",         "/home/siddhesh/Desktop/UOV_LLVM/llvm/test_uov"),
+    ("mayo",        "/home/siddhesh/Desktop/MAYO-C_Round3/MAYO-C/llvm/test_mayo"),
     ("snova",       "/home/siddhesh/Desktop/SNOVA_LLVM/SNOVA/llvm/test_snova"),
     ("qruov",      "/home/siddhesh/Desktop/QRUOV_LLVM/round2/llvm/test_qruov"),
 ]
@@ -53,8 +53,8 @@ SCHEMES = [
 # Palette shared with reports/timings/summarize_timings.py so a scheme keeps
 # the same colour across the timing and fault plots.
 SCHEME_COLORS = {
-    "mayo (round2)":        "#579F99",  # green  (round 2)
-    "mayo (round3)": "#D9A441",  # yellow (round 3)
+    "uov":         "#579F99",  # green
+    "mayo":        "#D9A441",  # yellow
     "snova":       "#C9828D",  # pink
     "qruov":      "#7886A8",  # purple
 }

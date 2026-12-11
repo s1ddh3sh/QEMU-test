@@ -12,13 +12,11 @@ per-function plotters so the visual language is identical.
 Each fault_report_<scheme>.csv carries all three tests (ineffective,
 correction, direct_leak) in the shared schema
     scheme,function,fault,source,test,detected,detail
-The scheme SERIES is taken from the FILENAME (not the csv's scheme column), so
-MAYO Round2 (this repo) and MAYO Round3 (fault_report_mayo_round3.csv) stay
-distinct even though both label their rows "mayo".
+The scheme SERIES is taken from the FILENAME (not the csv's scheme column).
 
 Inputs (reports/faults/, fault_report_all.csv excluded):
-    fault_report_mayo.csv          -> mayo (round2)
-    fault_report_mayo_round3.csv   -> mayo (round3)
+    fault_report_uov.csv           -> uov
+    fault_report_mayo.csv          -> mayo (Round3)
     fault_report_kyber.csv         -> kyber
     fault_report_dilithium.csv     -> dilithium
     fault_report_snova.csv         -> snova
@@ -52,8 +50,8 @@ DEFAULT_REPORTS = os.path.join(HERE, "reports", "faults")
 # filename (in the reports dir) -> scheme series label + a filesystem-safe slug.
 # Order here is the plotting order. fault_report_all.csv is intentionally absent.
 SCHEME_FILES = [
-    ("fault_report_mayo.csv",         "mayo (round2)", "mayo_round2"),
-    ("fault_report_mayo_round3.csv",  "mayo (round3)", "mayo_round3"),
+    ("fault_report_uov.csv",          "uov",           "uov"),
+    ("fault_report_mayo.csv",         "mayo",          "mayo"),
     ("fault_report_kyber.csv",        "kyber",         "kyber"),
     ("fault_report_dilithium.csv",    "dilithium",     "dilithium"),
     ("fault_report_snova.csv",        "snova",         "snova"),

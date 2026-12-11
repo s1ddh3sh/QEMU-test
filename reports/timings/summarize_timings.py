@@ -4,19 +4,19 @@ summarize_timings.py -- roll up per-function fault-test timing CSVs into one
 cross-scheme summary, and render timing plots (per scheme, and combined).
 
 Schemes covered (one CSV each, living in this timings/ folder):
-    kyber, dilithium, mayo (Round2), mayo(round3), snova, qruov
+    kyber, dilithium, uov, mayo (Round3), snova, qruov
 
 The per-scheme CSVs use slightly different column names and status vocab:
-    kyber/dilithium/mayo/mayo(round3):  function,status,seconds        (ok|test)
+    kyber/dilithium/mayo:               function,status,seconds        (ok|test)
     snova:                              function,status,elapsed_seconds (ok|summary)
-    qruov:                              function,outcome,time_seconds   (ok|skipped|build-failed|test-failed)
+    uov/qruov:                          function,outcome,time_seconds   (ok|skipped|build-failed|test-failed|timeout)
 
 This script normalises all of that. Only rows whose status/outcome is "ok"
 (a test that actually ran to completion) count toward the averages; failed,
 skipped, and synthetic summary rows (e.g. snova's __total_wall_clock__) are
 tallied separately and excluded from the timing statistics.
 
-The authoritative source of the mayo(round3), snova and qruov CSVs is outside
+The authoritative source of the uov, mayo, snova and qruov CSVs is outside
 this repo (see EXTERNAL_SOURCES). Pass --refresh to re-copy those into timings/
 before summarising; otherwise the in-repo copies are used as-is.
 
@@ -72,15 +72,15 @@ SUMMARY_CSV = os.path.join(HERE, "timing_schemes_summary.csv")
 FAULTS_CSV = os.path.join(HERE, "faults_analyzed_summary.csv")
 
 # scheme -> tests_<scheme> folder holding the per-function faulty LLVMs. The
-# in-repo schemes live here; mayo(round3)/snova/qruov live in their own repos
+# in-repo schemes live here; uov/mayo/snova/qruov live in their own repos
 # (note: those use the singular "test_" prefix). A faulty LLVM is any *.ll under
 # a function dir EXCEPT the base <func>/<func>.ll and anything under a gated
 # full_<scheme>[ _gated ] directory -- see count_faulty_llvms().
 FAULT_TESTS_DIRS = {
     "kyber":        os.path.join(REPO, "tests_kyber"),
     "dilithium":    os.path.join(REPO, "tests_dilithium"),
-    "mayo(round2)":         os.path.join(REPO, "tests_mayo"),
-    "mayo(round3)": "/home/siddhesh/Desktop/MAYO-C_Round3/MAYO-C/llvm/test_mayo",
+    "uov":          "/home/siddhesh/Desktop/UOV_LLVM/llvm/test_uov",
+    "mayo":         "/home/siddhesh/Desktop/MAYO-C_Round3/MAYO-C/llvm/test_mayo",
     "snova":        "/home/siddhesh/Desktop/SNOVA_LLVM/SNOVA/llvm/test_snova",
     "qruov":        "/home/siddhesh/Desktop/QRUOV_LLVM/round2/llvm/test_qruov",
 }
@@ -90,8 +90,8 @@ FAULT_TESTS_DIRS = {
 SCHEME_FILES = {
     "kyber":         "timing_kyber.csv",
     "dilithium":     "timing_dilithium.csv",
-    "mayo(round2)":          "timing_mayo.csv",          # Round2 (== dist_tests/mayo)
-    "mayo(round3)":  "timing_mayo(round3).csv",
+    "uov":           "timing_uov.csv",
+    "mayo":          "timing_mayo.csv",          # Round3 (== MAYO-C_Round3 dist_tests/mayo)
     "snova":         "timing_snova.csv",
     "qruov":         "timing_qruov.csv",
 }
@@ -99,7 +99,8 @@ SCHEME_FILES = {
 # Authoritative upstream locations for the schemes maintained outside this repo.
 # `--refresh` copies these into timings/ (over the filename in SCHEME_FILES).
 EXTERNAL_SOURCES = {
-    "mayo(round3)": "/home/siddhesh/Desktop/MAYO-C_Round3/MAYO-C/llvm/dist_tests/mayo/timing_mayo.csv",
+    "uov":          "/home/siddhesh/Desktop/UOV_LLVM/llvm/dist_tests/uov/timing_report.csv",
+    "mayo":         "/home/siddhesh/Desktop/MAYO-C_Round3/MAYO-C/llvm/dist_tests/mayo/timing_mayo.csv",
     "snova":        "/home/siddhesh/Desktop/SNOVA_LLVM/SNOVA/llvm/run_tests_all_timing.csv",
     "qruov":        "/home/siddhesh/Desktop/QRUOV_LLVM/round2/llvm/dist_tests/qruov/timing_report_main.csv",
 }
@@ -607,7 +608,7 @@ def main(argv=None):
     ap.add_argument("--combined-style", choices=(*COMBINED_STYLES, "all"), default="ecdf",
                     help="combined-plot style (default: ecdf; 'all' renders every style)")
     ap.add_argument("--refresh", action="store_true",
-                    help="re-copy the external mayo(round3)/snova/qruov CSVs first")
+                    help="re-copy the external uov/mayo/snova/qruov CSVs first")
     ap.add_argument("--no-plots", action="store_true", help="write summary CSV only")
     ap.add_argument("--scheme", action="append", default=None,
                     help="restrict per-scheme plots to this scheme (repeatable)")
