@@ -366,200 +366,298 @@ uov,KeccakF1600_StatePermute,binOpFault/KeccakF1600_StatePermute_line147_undef,t
 uov,KeccakF1600_StatePermute,binOpFault/KeccakF1600_StatePermute_line147_undef,test_result.txt,ineffective,yes,"DETECTED on 'state' pos 180 (s1=83 ineffective, s2=0 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,KeccakF1600_StatePermute,binOpFault/KeccakF1600_StatePermute_line147_zero,test_result.txt,ineffective,yes,"[+] INEFFECTIVE hit on 'state' pos 42: a pair on each of 4 public seeds [0, 1, 2, 3], constant over 1 ephemeral draw(s): p=0: s1=15 (ineffective) vs s2=0 (effective), p=1: s1=38 (ineffective) vs s2=0 (effective), p=2: s1=22 (ineffective) vs s2=0 (effective), p=3: s1=55 (ineffective) vs s2=0 (effective)"
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line22_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line2_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line36_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line3_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,binOpFault/_gf256v_add_u32.31_line6_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,loadStoreSkip/_gf256v_add_u32.31_line35_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,loadStoreSkip/_gf256v_add_u32.31_line35_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,loadStoreSkip/_gf256v_add_u32.31_line35_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,loadStoreSkip/_gf256v_add_u32.31_line37_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,loadStoreSkip/_gf256v_add_u32.31_line37_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,loadStoreSkip/_gf256v_add_u32.31_line37_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,loopOrFuncSkip/_gf256v_add_u32.31_fnSkip__gf256v_add_u32_aligned.32_line9,test_result.txt,correction,yes,"SATISFIED on 'accu_b' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,_gf256v_add_u32.31,loopOrFuncSkip/_gf256v_add_u32.31_fnSkip__gf256v_add_u32_aligned.32_line9,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_add_u32.31,loopOrFuncSkip/_gf256v_add_u32.31_fnSkip__gf256v_add_u32_aligned.32_line9,test_result.txt,ineffective,yes,"DETECTED on 'accu_b' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_add_u32.31,loopOrFuncSkip/_gf256v_add_u32.31_fnSkip__load_u32.33_line20,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,loopOrFuncSkip/_gf256v_add_u32.31_fnSkip__load_u32.33_line20,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,loopOrFuncSkip/_gf256v_add_u32.31_fnSkip__load_u32.33_line20,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32.31,loopOrFuncSkip/_gf256v_add_u32.31_fnSkip__store_u32.34_line23,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32.31,loopOrFuncSkip/_gf256v_add_u32.31_fnSkip__store_u32.34_line23,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32.31,loopOrFuncSkip/_gf256v_add_u32.31_fnSkip__store_u32.34_line23,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_opA,test_result.txt,correction,yes,"SATISFIED on 'accu_b' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_opA,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_opA,test_result.txt,ineffective,yes,"DETECTED on 'accu_b' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_undef,test_result.txt,correction,yes,"SATISFIED on 'accu_b' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_undef,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_undef,test_result.txt,ineffective,yes,"DETECTED on 'accu_b' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_zero,test_result.txt,correction,yes,"SATISFIED on 'accu_b' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_zero,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line14_zero,test_result.txt,ineffective,yes,"DETECTED on 'accu_b' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_opA,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_undef,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_zero,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_add_u32_aligned.32,binOpFault/_gf256v_add_u32_aligned.32_line28_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line13_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line13_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line13_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line15_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line15_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line15_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line27_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line27_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line27_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line29_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line29_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_add_u32_aligned.32,loadStoreSkip/_gf256v_add_u32_aligned.32_line29_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line22_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line4_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line54_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line5_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,binOpFault/_gf256v_madd_u32.44_line8_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line38_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line38_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line38_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line40_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line40_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line40_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line43_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line43_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line43_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line45_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line45_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line45_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line51_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line51_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line51_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line53_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line53_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line53_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line55_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line55_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loadStoreSkip/_gf256v_madd_u32.44_line55_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__gf256v_madd_u32_aligned.45_line10,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__gf256v_madd_u32_aligned.45_line10,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__gf256v_madd_u32_aligned.45_line10,test_result.txt,ineffective,yes,"DETECTED on 'accu_c' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__load_u32.33_line19,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__load_u32.33_line19,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__load_u32.33_line19,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__load_u32.33_line20,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__load_u32.33_line20,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__load_u32.33_line20,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__store_u32.34_line23,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__store_u32.34_line23,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip__store_u32.34_line23,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip_gf256_bmask_u32.46_line12,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip_gf256_bmask_u32.46_line12,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip_gf256_bmask_u32.46_line12,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip_gf256v_mul_bmask_u32.47_line21,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip_gf256v_mul_bmask_u32.47_line21,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip_gf256v_mul_bmask_u32.47_line21,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip_gf256v_mul_bmask_u32.47_line44,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip_gf256v_mul_bmask_u32.47_line44,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32.44,loopOrFuncSkip/_gf256v_madd_u32.44_fnSkip_gf256v_mul_bmask_u32.47_line44,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_opA,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_opA,test_result.txt,ineffective,yes,"DETECTED on 'accu_c' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_undef,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_undef,test_result.txt,ineffective,yes,"DETECTED on 'accu_c' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_zero,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line14_zero,test_result.txt,ineffective,yes,"DETECTED on 'accu_c' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_opA,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_undef,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_zero,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,binOpFault/_gf256v_madd_u32_aligned.45_line46_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line11_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line11_mem,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line11_mem,test_result.txt,ineffective,yes,"DETECTED on 'accu_c' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line13_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line13_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line13_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line15_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line15_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line15_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line30_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line30_mem,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line30_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line32_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line32_mem,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line32_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line35_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line35_mem,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line35_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line37_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line37_mem,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line37_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line43_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line43_mem,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line43_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line45_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line45_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line45_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line47_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line47_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32_aligned.45,loadStoreSkip/_gf256v_madd_u32_aligned.45_line47_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loopOrFuncSkip/_gf256v_madd_u32_aligned.45_fnSkip_gf256_bmask_u32.46_line2,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loopOrFuncSkip/_gf256v_madd_u32_aligned.45_fnSkip_gf256_bmask_u32.46_line2,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,loopOrFuncSkip/_gf256v_madd_u32_aligned.45_fnSkip_gf256_bmask_u32.46_line2,test_result.txt,ineffective,yes,"DETECTED on 'accu_c' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_gf256v_madd_u32_aligned.45,loopOrFuncSkip/_gf256v_madd_u32_aligned.45_fnSkip_gf256v_mul_bmask_u32.47_line12,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loopOrFuncSkip/_gf256v_madd_u32_aligned.45_fnSkip_gf256v_mul_bmask_u32.47_line12,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_gf256v_madd_u32_aligned.45,loopOrFuncSkip/_gf256v_madd_u32_aligned.45_fnSkip_gf256v_mul_bmask_u32.47_line12,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_gf256v_madd_u32_aligned.45,loopOrFuncSkip/_gf256v_madd_u32_aligned.45_fnSkip_gf256v_mul_bmask_u32.47_line36,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_gf256v_madd_u32_aligned.45,loopOrFuncSkip/_gf256v_madd_u32_aligned.45_fnSkip_gf256v_mul_bmask_u32.47_line36,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_gf256v_madd_u32_aligned.45,loopOrFuncSkip/_gf256v_madd_u32_aligned.45_fnSkip_gf256v_mul_bmask_u32.47_line36,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_load_u32.33,loadStoreSkip/_load_u32.33_line2_mem,test_result.txt,correction,yes,"SATISFIED on 'ret' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,_load_u32.33,loadStoreSkip/_load_u32.33_line2_mem,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_load_u32.33,loadStoreSkip/_load_u32.33_line2_mem,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_load_u32.33,loopOrFuncSkip/_load_u32.33_fnSkip_memcpy_line1,test_result.txt,correction,yes,"SATISFIED on 'ret' pos 0 (secret-dependent constant: s1=0 alpha1=112 vs s2=1 alpha2=113, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,_load_u32.33,loopOrFuncSkip/_load_u32.33_fnSkip_memcpy_line1,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'a'
 uov,_load_u32.33,loopOrFuncSkip/_load_u32.33_fnSkip_memcpy_line1,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=112 ineffective, s2=0 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,_store_u32.34,loadStoreSkip/_store_u32.34_line1_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,_store_u32.34,loadStoreSkip/_store_u32.34_line1_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,_store_u32.34,loadStoreSkip/_store_u32.34_line1_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,_store_u32.34,loopOrFuncSkip/_store_u32.34_fnSkip_memcpy_line2,test_result.txt,correction,yes,"SATISFIED on 'a' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,_store_u32.34,loopOrFuncSkip/_store_u32.34_fnSkip_memcpy_line2,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'r'
 uov,_store_u32.34,loopOrFuncSkip/_store_u32.34_fnSkip_memcpy_line2,test_result.txt,ineffective,yes,"DETECTED on 'a' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf256_bmask_u32.46,loadStoreSkip/gf256_bmask_u32.46_line7_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf256_bmask_u32.46,loadStoreSkip/gf256_bmask_u32.46_line7_mem,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf256_bmask_u32.46,loadStoreSkip/gf256_bmask_u32.46_line7_mem,test_result.txt,ineffective,yes,"DETECTED on 'bm' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf256_bmask_u32.46,loopOrFuncSkip/gf256_bmask_u32.46_fnSkip_gf_bit_mask_u32.48_line5,test_result.txt,correction,yes,"SATISFIED on 'bm' pos 0 (secret-dependent constant: s1=1 alpha1=254 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,gf256_bmask_u32.46,loopOrFuncSkip/gf256_bmask_u32.46_fnSkip_gf_bit_mask_u32.48_line5,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf256_bmask_u32.46,loopOrFuncSkip/gf256_bmask_u32.46_fnSkip_gf_bit_mask_u32.48_line5,test_result.txt,ineffective,yes,"DETECTED on 'bm' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf256v_mul_bmask_u32.47,binOpFault/gf256v_mul_bmask_u32.47_line10_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
 uov,gf256v_mul_bmask_u32.47,binOpFault/gf256v_mul_bmask_u32.47_line10_opA,test_result.txt,ineffective,no,no disagreement found in range swept
@@ -1032,373 +1130,557 @@ uov,gf256v_mul_bmask_u32.47,loadStoreSkip/gf256v_mul_bmask_u32.47_line69_mem,tes
 uov,gf256v_mul_bmask_u32.47,loadStoreSkip/gf256v_mul_bmask_u32.47_line9_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
 uov,gf256v_mul_bmask_u32.47,loadStoreSkip/gf256v_mul_bmask_u32.47_line9_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_opB,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_opB,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_undef,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_undef,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_zero,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line0_zero,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_opA,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_opA,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_opB,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_opB,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_undef,test_result.txt,correction,yes,"SATISFIED on 'ret' pos 0 (secret-dependent constant: s1=1 alpha1=254 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_undef,direct_leak_result.txt,direct_leak,yes,secret-buf: faulty output 'ret' equals input 'b' in all 12 trace(s) where the fault changed it
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_undef,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_zero,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line1_zero,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_opA,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_opA,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_undef,test_result.txt,correction,yes,"SATISFIED on 'ret' pos 0 (secret-dependent constant: s1=1 alpha1=254 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_undef,direct_leak_result.txt,direct_leak,yes,secret-buf: faulty output 'ret' equals input 'b' in all 12 trace(s) where the fault changed it
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_undef,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_zero,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'b'
 uov,gf_bit_mask_u32.48,binOpFault/gf_bit_mask_u32.48_line2_zero,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_bit_mask_u32.48,loopOrFuncSkip/gf_bit_mask_u32.48_fnSkip_gf_value_barrier_u32.49_line3,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_bit_mask_u32.48,loopOrFuncSkip/gf_bit_mask_u32.48_fnSkip_gf_value_barrier_u32.49_line3,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,gf_bit_mask_u32.48,loopOrFuncSkip/gf_bit_mask_u32.48_fnSkip_gf_value_barrier_u32.49_line3,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_opB,test_result.txt,correction,yes,"SATISFIED on 'ret' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_opB,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'x'
 uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_opB,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_undef,test_result.txt,correction,yes,"SATISFIED on 'ret' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_undef,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'x'
 uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_undef,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_zero,test_result.txt,correction,yes,"SATISFIED on 'ret' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_zero,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'x'
 uov,gf_value_barrier_u32.49,binOpFault/gf_value_barrier_u32.49_line2_zero,test_result.txt,ineffective,yes,"DETECTED on 'ret' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,keccak_absorb,binOpFault/keccak_absorb_line19_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line19_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line19_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line19_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line19_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line19_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line19_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line19_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line19_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line19_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line19_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line19_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line20_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line20_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line20_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line20_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line20_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line20_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line20_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line20_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line20_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line20_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line20_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line20_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line22_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line22_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line22_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line22_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line22_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line22_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line22_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line22_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line22_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line22_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line22_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line22_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line23_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line23_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line23_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line23_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line23_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line23_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line23_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line23_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line23_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line23_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line23_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line23_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line26_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line26_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line26_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line26_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line26_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line26_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line26_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line26_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line26_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line26_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line26_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line26_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line29_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line29_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line29_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line29_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line29_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line29_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line29_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line29_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line29_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line29_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line29_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line29_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line32_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line32_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line32_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line32_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line32_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line32_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line32_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line32_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line32_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line32_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line32_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line32_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line33_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line33_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line33_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line33_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line33_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line33_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line33_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line33_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line33_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line33_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line33_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line33_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line38_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line38_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line38_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line38_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line38_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line38_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line38_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line38_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line38_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line38_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line38_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line38_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line43_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line43_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line43_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line43_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line43_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line43_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line43_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line43_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line43_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line43_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line43_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line43_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line44_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line44_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line44_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line44_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line44_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line44_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line44_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line44_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line44_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line44_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line44_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line44_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line46_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line46_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line46_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line46_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line46_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line46_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line46_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line46_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line46_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line46_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line46_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line46_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line47_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line47_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line47_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line47_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line47_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line47_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line47_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line47_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line47_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line47_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line47_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line47_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line4_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line4_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line4_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line4_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line4_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line4_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line4_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line4_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line4_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line4_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line4_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line50_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line50_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line50_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line50_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line50_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line50_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line50_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line50_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line50_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line50_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line50_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line50_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line53_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line53_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line53_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line53_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line53_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line53_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line53_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line53_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line53_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,binOpFault/keccak_absorb_line53_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,binOpFault/keccak_absorb_line53_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,binOpFault/keccak_absorb_line53_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line17_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,loadStoreSkip/keccak_absorb_line17_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line17_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line25_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,loadStoreSkip/keccak_absorb_line25_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line25_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line27_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,loadStoreSkip/keccak_absorb_line27_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line27_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line41_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,loadStoreSkip/keccak_absorb_line41_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line41_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line49_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,loadStoreSkip/keccak_absorb_line49_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line49_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line51_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,loadStoreSkip/keccak_absorb_line51_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,loadStoreSkip/keccak_absorb_line51_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,loopOrFuncSkip/keccak_absorb_fnSkip_KeccakF1600_StatePermute_line34,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,loopOrFuncSkip/keccak_absorb_fnSkip_KeccakF1600_StatePermute_line34,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,loopOrFuncSkip/keccak_absorb_fnSkip_KeccakF1600_StatePermute_line34,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_absorb,loopOrFuncSkip/keccak_absorb_fnSkip_llvm.umax.i32_line7,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_absorb,loopOrFuncSkip/keccak_absorb_fnSkip_llvm.umax.i32_line7,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_absorb,loopOrFuncSkip/keccak_absorb_fnSkip_llvm.umax.i32_line7,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line0_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line0_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line0_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line0_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line0_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line0_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line0_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line0_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line0_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line0_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line0_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line0_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line13_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line13_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line13_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line13_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line13_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line13_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line13_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line13_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line13_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line13_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line13_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line13_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line1_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line1_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line1_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line1_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line1_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line1_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line1_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line1_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line1_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line1_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line1_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line1_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line3_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line3_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line3_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line3_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line3_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line3_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line3_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line3_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line3_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line3_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line3_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line3_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line4_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line4_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line4_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line4_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line4_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line4_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line4_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line4_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line4_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line4_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line4_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line4_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line7_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line7_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line7_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line7_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line7_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line7_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line7_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line7_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line7_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,binOpFault/keccak_finalize_line7_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,binOpFault/keccak_finalize_line7_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,binOpFault/keccak_finalize_line7_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,loadStoreSkip/keccak_finalize_line12_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,loadStoreSkip/keccak_finalize_line12_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,loadStoreSkip/keccak_finalize_line12_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,loadStoreSkip/keccak_finalize_line14_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,loadStoreSkip/keccak_finalize_line14_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,loadStoreSkip/keccak_finalize_line14_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,loadStoreSkip/keccak_finalize_line6_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,loadStoreSkip/keccak_finalize_line6_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,loadStoreSkip/keccak_finalize_line6_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_finalize,loadStoreSkip/keccak_finalize_line8_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_finalize,loadStoreSkip/keccak_finalize_line8_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_finalize,loadStoreSkip/keccak_finalize_line8_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_init,loadStoreSkip/keccak_init_line5_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_init,loadStoreSkip/keccak_init_line5_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_init,loadStoreSkip/keccak_init_line5_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line15_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line17_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line19_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line22_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line23_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line25_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line29_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line33_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_opB,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_opB,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_opB,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_undef,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_undef,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_undef,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_zero,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_zero,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,binOpFault/keccak_squeeze_line34_zero,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,loadStoreSkip/keccak_squeeze_line21_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,loadStoreSkip/keccak_squeeze_line21_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,loadStoreSkip/keccak_squeeze_line21_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,loadStoreSkip/keccak_squeeze_line27_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,loadStoreSkip/keccak_squeeze_line27_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,loadStoreSkip/keccak_squeeze_line27_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeeze,loopOrFuncSkip/keccak_squeeze_fnSkip_KeccakF1600_StatePermute_line8,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeeze,loopOrFuncSkip/keccak_squeeze_fnSkip_KeccakF1600_StatePermute_line8,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeeze,loopOrFuncSkip/keccak_squeeze_fnSkip_KeccakF1600_StatePermute_line8,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeezeblocks,loadStoreSkip/keccak_squeezeblocks_line14_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeezeblocks,loadStoreSkip/keccak_squeezeblocks_line14_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeezeblocks,loadStoreSkip/keccak_squeezeblocks_line14_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeezeblocks,loopOrFuncSkip/keccak_squeezeblocks_fnSkip_KeccakF1600_StatePermute_line6,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeezeblocks,loopOrFuncSkip/keccak_squeezeblocks_fnSkip_KeccakF1600_StatePermute_line6,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeezeblocks,loopOrFuncSkip/keccak_squeezeblocks_fnSkip_KeccakF1600_StatePermute_line6,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,keccak_squeezeblocks,loopOrFuncSkip/keccak_squeezeblocks_fnSkip_store64_line15,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,keccak_squeezeblocks,loopOrFuncSkip/keccak_squeezeblocks_fnSkip_store64_line15,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,keccak_squeezeblocks,loopOrFuncSkip/keccak_squeezeblocks_fnSkip_store64_line15,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,l1_mat_from_s,loopOrFuncSkip/l1_mat_from_s_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_line0,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,l1_mat_from_s,loopOrFuncSkip/l1_mat_from_s_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_line0,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'S'; eph_secret: no faulty output equals input 'vinegar'
 uov,l1_mat_from_s,loopOrFuncSkip/l1_mat_from_s_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_line0,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_calc_l1_mat,loopOrFuncSkip/ov_calc_l1_mat_fnSkip_l1_mat_from_s_line1,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_calc_l1_mat,loopOrFuncSkip/ov_calc_l1_mat_fnSkip_l1_mat_from_s_line1,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces; eph_secret: the fault changed no output in the traces
 uov,ov_calc_l1_mat,loopOrFuncSkip/ov_calc_l1_mat_fnSkip_l1_mat_from_s_line1,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_absorb,loadStoreSkip/ov_fips202_ref_shake256_absorb_line1_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_absorb,loadStoreSkip/ov_fips202_ref_shake256_absorb_line1_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_absorb,loadStoreSkip/ov_fips202_ref_shake256_absorb_line1_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_absorb,loadStoreSkip/ov_fips202_ref_shake256_absorb_line4_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_absorb,loadStoreSkip/ov_fips202_ref_shake256_absorb_line4_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_absorb,loadStoreSkip/ov_fips202_ref_shake256_absorb_line4_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_absorb,loopOrFuncSkip/ov_fips202_ref_shake256_absorb_fnSkip_keccak_absorb_line2,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_absorb,loopOrFuncSkip/ov_fips202_ref_shake256_absorb_fnSkip_keccak_absorb_line2,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_absorb,loopOrFuncSkip/ov_fips202_ref_shake256_absorb_fnSkip_keccak_absorb_line2,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_finalize,loadStoreSkip/ov_fips202_ref_shake256_finalize_line1_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_finalize,loadStoreSkip/ov_fips202_ref_shake256_finalize_line1_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_finalize,loadStoreSkip/ov_fips202_ref_shake256_finalize_line1_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_finalize,loadStoreSkip/ov_fips202_ref_shake256_finalize_line4_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_finalize,loadStoreSkip/ov_fips202_ref_shake256_finalize_line4_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_finalize,loadStoreSkip/ov_fips202_ref_shake256_finalize_line4_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_finalize,loopOrFuncSkip/ov_fips202_ref_shake256_finalize_fnSkip_keccak_finalize_line2,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_finalize,loopOrFuncSkip/ov_fips202_ref_shake256_finalize_fnSkip_keccak_finalize_line2,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_finalize,loopOrFuncSkip/ov_fips202_ref_shake256_finalize_fnSkip_keccak_finalize_line2,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_init,loadStoreSkip/ov_fips202_ref_shake256_init_line2_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_init,loadStoreSkip/ov_fips202_ref_shake256_init_line2_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_init,loadStoreSkip/ov_fips202_ref_shake256_init_line2_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_init,loopOrFuncSkip/ov_fips202_ref_shake256_init_fnSkip_keccak_init_line0,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_init,loopOrFuncSkip/ov_fips202_ref_shake256_init_fnSkip_keccak_init_line0,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_init,loopOrFuncSkip/ov_fips202_ref_shake256_init_fnSkip_keccak_init_line0,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_squeeze,loadStoreSkip/ov_fips202_ref_shake256_squeeze_line1_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_squeeze,loadStoreSkip/ov_fips202_ref_shake256_squeeze_line1_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_squeeze,loadStoreSkip/ov_fips202_ref_shake256_squeeze_line1_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_squeeze,loadStoreSkip/ov_fips202_ref_shake256_squeeze_line4_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_squeeze,loadStoreSkip/ov_fips202_ref_shake256_squeeze_line4_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_squeeze,loadStoreSkip/ov_fips202_ref_shake256_squeeze_line4_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_squeeze,loopOrFuncSkip/ov_fips202_ref_shake256_squeeze_fnSkip_keccak_squeeze_line2,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_squeeze,loopOrFuncSkip/ov_fips202_ref_shake256_squeeze_fnSkip_keccak_squeeze_line2,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_squeeze,loopOrFuncSkip/ov_fips202_ref_shake256_squeeze_fnSkip_keccak_squeeze_line2,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_fips202_ref_shake256_squeezeblocks,loopOrFuncSkip/ov_fips202_ref_shake256_squeezeblocks_fnSkip_keccak_squeezeblocks_line0,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_fips202_ref_shake256_squeezeblocks,loopOrFuncSkip/ov_fips202_ref_shake256_squeezeblocks_fnSkip_keccak_squeezeblocks_line0,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_fips202_ref_shake256_squeezeblocks,loopOrFuncSkip/ov_fips202_ref_shake256_squeezeblocks_fnSkip_keccak_squeezeblocks_line0,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_memcpy_line43,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_memcpy_line43,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'sk'
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_memcpy_line43,test_result.txt,ineffective,yes,"DETECTED on 'signature' pos 16 (s1=105 ineffective, s2=0 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_ov_calc_l1_mat_line26,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_ov_calc_l1_mat_line26,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_ov_calc_l1_mat_line26,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256_line28,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256_line28,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256_line28,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_line47,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_line47,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'sk'
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_line47,test_result.txt,ineffective,yes,"DETECTED on 'signature' pos 21 (s1=45 ineffective, s2=0 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_ctx_copy_line14,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_ctx_copy_line14,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'sk'
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_ctx_copy_line14,test_result.txt,ineffective,yes,"DETECTED on 'signature' pos 10 (s1=2 ineffective, s2=0 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_ctx_copy_line23,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_ctx_copy_line23,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_ctx_copy_line23,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_final_digest_line25,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_final_digest_line25,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_final_digest_line25,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_final_digest_line39,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_final_digest_line39,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_final_digest_line39,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_final_digest_line41,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_final_digest_line41,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_final_digest_line41,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_update_line16,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_update_line16,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'sk'
 uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_update_line16,test_result.txt,ineffective,yes,"DETECTED on 'signature' pos 8 (s1=55 ineffective, s2=0 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
+uov,ov_sign_core,loopOrFuncSkip/ov_sign_core_fnSkip_pqov_uov_Ip_ref_hash_update_line24,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256,loadStoreSkip/pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256_line13_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
 uov,pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256,loadStoreSkip/pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256_line13_mem,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256,loadStoreSkip/pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256_line31_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
@@ -1409,7 +1691,9 @@ uov,pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256,loopOrFuncSkip/pqov_uov_Ip_ref_
 uov,pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256,loopOrFuncSkip/pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256_fnSkip__gf256v_madd_u32.44_line33,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256,loopOrFuncSkip/pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_line11,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
 uov,pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256,loopOrFuncSkip/pqov_uov_Ip_ref_batch_quad_trimat_eval_gf256_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_line11,test_result.txt,ineffective,no,no disagreement found in range swept
+uov,pqov_uov_Ip_ref_generate_keypair,loopOrFuncSkip/pqov_uov_Ip_ref_generate_keypair_fnSkip_memcpy_line13,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'sk_seed'
 uov,pqov_uov_Ip_ref_generate_keypair,loopOrFuncSkip/pqov_uov_Ip_ref_generate_keypair_fnSkip_memcpy_line13,test_result.txt,ineffective,yes,"[+] INEFFECTIVE hit on 'rpk' pos 313919: a pair on each of 4 public seeds [0, 1, 2, 3], constant over 1 ephemeral draw(s): p=0: s1=2 (ineffective) vs s2=0 (effective), p=1: s1=8 (ineffective) vs s2=0 (effective), p=2: s1=18 (ineffective) vs s2=0 (effective), p=3: s1=3 (ineffective) vs s2=0 (effective)"
+uov,pqov_uov_Ip_ref_generate_keypair,loopOrFuncSkip/pqov_uov_Ip_ref_generate_keypair_fnSkip_memcpy_line3,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,pqov_uov_Ip_ref_gf256mat_prod,loopOrFuncSkip/pqov_uov_Ip_ref_gf256mat_prod_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_ref_line0,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
 uov,pqov_uov_Ip_ref_gf256mat_prod,loopOrFuncSkip/pqov_uov_Ip_ref_gf256mat_prod_fnSkip_pqov_uov_Ip_ref_gf256mat_prod_ref_line0,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,pqov_uov_Ip_ref_gf256mat_prod_ref,loadStoreSkip/pqov_uov_Ip_ref_gf256mat_prod_ref_line7_mem,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
@@ -1417,32 +1701,45 @@ uov,pqov_uov_Ip_ref_gf256mat_prod_ref,loadStoreSkip/pqov_uov_Ip_ref_gf256mat_pro
 uov,pqov_uov_Ip_ref_gf256mat_prod_ref,loopOrFuncSkip/pqov_uov_Ip_ref_gf256mat_prod_ref_fnSkip__gf256v_madd_u32.55_line8,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
 uov,pqov_uov_Ip_ref_gf256mat_prod_ref,loopOrFuncSkip/pqov_uov_Ip_ref_gf256mat_prod_ref_fnSkip__gf256v_madd_u32.55_line8,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,pqov_uov_Ip_ref_hash_ctx_copy,loopOrFuncSkip/pqov_uov_Ip_ref_hash_ctx_copy_fnSkip_memcpy_line0,test_result.txt,correction,yes,"SATISFIED on 'nctx' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,pqov_uov_Ip_ref_hash_ctx_copy,loopOrFuncSkip/pqov_uov_Ip_ref_hash_ctx_copy_fnSkip_memcpy_line0,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'octx'
 uov,pqov_uov_Ip_ref_hash_ctx_copy,loopOrFuncSkip/pqov_uov_Ip_ref_hash_ctx_copy_fnSkip_memcpy_line0,test_result.txt,ineffective,yes,"DETECTED on 'nctx' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,pqov_uov_Ip_ref_hash_final_digest,loopOrFuncSkip/pqov_uov_Ip_ref_hash_final_digest_fnSkip_ov_fips202_ref_shake256_finalize_line0,test_result.txt,correction,yes,"SATISFIED on 'out' pos 0 (secret-dependent constant: s1=0 alpha1=70 vs s2=1 alpha2=202, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,pqov_uov_Ip_ref_hash_final_digest,loopOrFuncSkip/pqov_uov_Ip_ref_hash_final_digest_fnSkip_ov_fips202_ref_shake256_finalize_line0,direct_leak_result.txt,direct_leak,yes,secret-buf: faulty output 'out' equals input 'ctx' in all 8 trace(s) where the fault changed it
 uov,pqov_uov_Ip_ref_hash_final_digest,loopOrFuncSkip/pqov_uov_Ip_ref_hash_final_digest_fnSkip_ov_fips202_ref_shake256_finalize_line0,test_result.txt,ineffective,yes,"DETECTED on 'out' pos 39 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,pqov_uov_Ip_ref_hash_final_digest,loopOrFuncSkip/pqov_uov_Ip_ref_hash_final_digest_fnSkip_ov_fips202_ref_shake256_squeeze_line7,test_result.txt,correction,yes,"SATISFIED on 'out' pos 0 (secret-dependent constant: s1=0 alpha1=70 vs s2=1 alpha2=203, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,pqov_uov_Ip_ref_hash_final_digest,loopOrFuncSkip/pqov_uov_Ip_ref_hash_final_digest_fnSkip_ov_fips202_ref_shake256_squeeze_line7,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'ctx'
 uov,pqov_uov_Ip_ref_hash_final_digest,loopOrFuncSkip/pqov_uov_Ip_ref_hash_final_digest_fnSkip_ov_fips202_ref_shake256_squeeze_line7,test_result.txt,ineffective,yes,"DETECTED on 'out' pos 39 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,pqov_uov_Ip_ref_hash_final_digest,loopOrFuncSkip/pqov_uov_Ip_ref_hash_final_digest_fnSkip_ov_fips202_ref_shake256_squeezeblocks_line2,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,pqov_uov_Ip_ref_hash_final_digest,loopOrFuncSkip/pqov_uov_Ip_ref_hash_final_digest_fnSkip_ov_fips202_ref_shake256_squeezeblocks_line2,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,pqov_uov_Ip_ref_hash_final_digest,loopOrFuncSkip/pqov_uov_Ip_ref_hash_final_digest_fnSkip_ov_fips202_ref_shake256_squeezeblocks_line2,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,pqov_uov_Ip_ref_hash_init,loopOrFuncSkip/pqov_uov_Ip_ref_hash_init_fnSkip_ov_fips202_ref_shake256_init_line0,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,pqov_uov_Ip_ref_hash_init,loopOrFuncSkip/pqov_uov_Ip_ref_hash_init_fnSkip_ov_fips202_ref_shake256_init_line0,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,pqov_uov_Ip_ref_hash_init,loopOrFuncSkip/pqov_uov_Ip_ref_hash_init_fnSkip_ov_fips202_ref_shake256_init_line0,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,pqov_uov_Ip_ref_hash_update,loopOrFuncSkip/pqov_uov_Ip_ref_hash_update_fnSkip_ov_fips202_ref_shake256_absorb_line0,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,pqov_uov_Ip_ref_hash_update,loopOrFuncSkip/pqov_uov_Ip_ref_hash_update_fnSkip_ov_fips202_ref_shake256_absorb_line0,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,pqov_uov_Ip_ref_hash_update,loopOrFuncSkip/pqov_uov_Ip_ref_hash_update_fnSkip_ov_fips202_ref_shake256_absorb_line0,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,pqov_uov_Ip_ref_ov_sign,loopOrFuncSkip/pqov_uov_Ip_ref_ov_sign_fnSkip_ov_sign_core_line0,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,pqov_uov_Ip_ref_ov_sign,loopOrFuncSkip/pqov_uov_Ip_ref_ov_sign_fnSkip_ov_sign_core_line0,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'sk'
 uov,pqov_uov_Ip_ref_ov_sign,loopOrFuncSkip/pqov_uov_Ip_ref_ov_sign_fnSkip_ov_sign_core_line0,test_result.txt,ineffective,yes,"DETECTED on 'signature' pos 84 (s1=30 ineffective, s2=0 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,pqov_uov_Ip_ref_randombytes,loadStoreSkip/pqov_uov_Ip_ref_randombytes_line9_mem,test_result.txt,correction,yes,"SATISFIED on 'x' pos 0 (secret-dependent constant: s1=0 alpha1=45 vs s2=1 alpha2=44, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,pqov_uov_Ip_ref_randombytes,loadStoreSkip/pqov_uov_Ip_ref_randombytes_line9_mem,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,pqov_uov_Ip_ref_randombytes,loadStoreSkip/pqov_uov_Ip_ref_randombytes_line9_mem,test_result.txt,ineffective,yes,"DETECTED on 'x' pos 0 (s1=45 ineffective, s2=0 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,pqov_uov_Ip_ref_sign,loopOrFuncSkip/pqov_uov_Ip_ref_sign_fnSkip_pqov_uov_Ip_ref_signature_line2,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
 uov,pqov_uov_Ip_ref_sign,loopOrFuncSkip/pqov_uov_Ip_ref_sign_fnSkip_pqov_uov_Ip_ref_signature_line2,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,pqov_uov_Ip_ref_signature,loopOrFuncSkip/pqov_uov_Ip_ref_signature_fnSkip_pqov_uov_Ip_ref_ov_sign_line1,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
 uov,pqov_uov_Ip_ref_signature,loopOrFuncSkip/pqov_uov_Ip_ref_signature_fnSkip_pqov_uov_Ip_ref_ov_sign_line1,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,store64,binOpFault/store64_line6_opA,test_result.txt,correction,no,no two secrets with differing constant nonzero Delta found in range swept
+uov,store64,binOpFault/store64_line6_opA,direct_leak_result.txt,direct_leak,no,secret-buf: the fault changed no output in the traces
 uov,store64,binOpFault/store64_line6_opA,test_result.txt,ineffective,no,no disagreement found in range swept
 uov,store64,binOpFault/store64_line6_opB,test_result.txt,correction,yes,"SATISFIED on 'x' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,store64,binOpFault/store64_line6_opB,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'u'
 uov,store64,binOpFault/store64_line6_opB,test_result.txt,ineffective,yes,"DETECTED on 'x' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,store64,binOpFault/store64_line6_undef,test_result.txt,correction,yes,"SATISFIED on 'x' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,store64,binOpFault/store64_line6_undef,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'u'
 uov,store64,binOpFault/store64_line6_undef,test_result.txt,ineffective,yes,"DETECTED on 'x' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,store64,binOpFault/store64_line6_zero,test_result.txt,correction,yes,"SATISFIED on 'x' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,store64,binOpFault/store64_line6_zero,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'u'
 uov,store64,binOpFault/store64_line6_zero,test_result.txt,ineffective,yes,"DETECTED on 'x' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"
 uov,store64,loadStoreSkip/store64_line9_mem,test_result.txt,correction,yes,"SATISFIED on 'x' pos 0 (secret-dependent constant: s1=1 alpha1=1 vs s2=2 alpha2=2, each a nonzero Delta constant [y1 = y2 xor alpha] over all 4 swept p x 1 ephemeral draw(s))"
+uov,store64,loadStoreSkip/store64_line9_mem,direct_leak_result.txt,direct_leak,no,secret-buf: no faulty output equals input 'u'
 uov,store64,loadStoreSkip/store64_line9_mem,test_result.txt,ineffective,yes,"DETECTED on 'x' pos 0 (s1=0 ineffective, s2=1 effective; pair on each of 4 public seeds, constant over 1 ephemeral draw(s))"

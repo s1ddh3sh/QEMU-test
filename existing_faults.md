@@ -31,7 +31,7 @@ c[i] = add_f(a[i], b[i])    // s_i = v_i xor Ox_i
 Skipping the call replaces its result with the first argument, so
 
 ```
-s[0] = v[0]            instead of   s[0] = v[0] ⊕ Ox[0]
+s[0] = v[0] or s[0] = Ox[0]           instead of   s[0] = v[0] ⊕ Ox[0]
 ```
 
 ### Attacks Detected:
@@ -107,7 +107,8 @@ giving `s = v` (direct leak of the ephemeral);
 
 ---
 
-## Target function: `m_vec_mul_add`: scalar*vector multiplication across m dimension
+## New location :
+Target function: `m_vec_mul_add` - scalar*vector multiplication across m dimension
 
 - Used in intermediate calculaton of A=v*L, where L(expanded secret) : `L= (P1 + P1t)*O + P2`
 - `m_vec_mul_add` : acc ⊕= v[0]*L  in a **bit-sliced** manner.
@@ -313,7 +314,7 @@ pack_ciphertext(c, &b, &v);                   // v Is packed into the ciphertext
 
 ### Hermelink, Pessl, Poppelmann, *Fault-Enabled Chosen-Ciphertext Attacks on Kyber* :
 
-The paper flips **one** **bit** of a valid ciphertext and lets a fault **"correct"** that ciphertext again during decapsulation. We do not inject bit faults, so the match is **not the same location or primitive,** but flags the same *correctable output of the ciphertext* through the **correction test (T_CF)** on `poly_add`.
+The paper flips **one** **bit** of a valid ciphertext and lets a fault **"correct"** that ciphertext again during decapsulation. We do not inject bit faults, so the match is **not the same location,** but flags the same *correctable output of the ciphertext* through the **correction test (T_CF)** on `poly_add`.
 
 So `a = v` (the running accumulator) and `b = epp` is the term added.
 
@@ -334,7 +335,7 @@ so the ciphertext coefficient is shifted by the **constant additive
 correction `α = b`** — exactly an additive ciphertext manipulation that a
 later step could "correct" by adding `b` back.
 
-**Detection : correction test (T_CF).** 
+**Detection: correction test (T_CF).** 
 
 ```
 [+] INEFFECTIVE hit at pos 0: a pair exists on each of 4 public seeds [0, 1, 2, 3], constant over 1 ephemeral draw(s): 
@@ -382,7 +383,7 @@ if (polyvecl_chknorm(&z, GAMMA1 - BETA))
 > For each signing attempt, the adversary can inject a single instruction-skipping fault during the computation `z = y + c·s1` that skips one coefficient addition in one secret key component. Concretely, if the targeted coefficient is position `i` in component `j`, the faulty signature contains `z'_j[i] = y_j[i]` instead of `z_j[i] = y_j[i] + (c·s1)_j[i]`, while all other coefficients are computed normally.
 > 
 
-This is a **correction fault**: a single additive term is dropped from one `z` coefficient so the faulty `z` differs from the correct one by a **additive correction.** Exactly detected by the correction fault test (T_CF) on `polyvecl_add` fn.
+This is a **correction fault**: a single additive term is dropped from one `z` coefficient so the faulty `z` differs from the correct one by the **additive correction,** which is detected by the correction fault test (T_CF) on `polyvecl_add` fn.
 
 **Target instruction from `poly_add` (inside the `polyvecl_add` loop):**
 
@@ -404,7 +405,7 @@ This is a **correction fault**: a single additive term is dropped from one `z` c
 
 ---
 
-## Inside `poly_add` : `z` pass one operand instead of add
+## Inside `poly_add` : `z` passes one operand instead of add
 
 **Target instruction inside `poly_add`**:
 
@@ -433,51 +434,53 @@ The same attack can be realized by a new location, i.e, faulting the load in `po
 
 ```
 
----
+## New findings (not usable):
 
-## Rounding / hint / high-bits : constant-α correction on `w1`, `h`, `t0`, `t1`
+### 1. Fault at decompose,
 
-**(New finding — signing/keygen-side rounding-correction, not covered by a single existing
-Dilithium paper.)**
+```c
+polyveck_decompose(&w1, &w0, &w1);   // w0 = LowBits(w),  w1 = HighBits(w)
+...
+polyveck_pointwise_poly_montgomery(&h,&cp,&s2); // h  = c·s2 (NTT domain)
+polyveck_invntt_tomont(&h);           
+polyveck_sub(&w0, &w0, &h);               
+...
+polyveck_pointwise_poly_montgomery(&h,&cp,&t0);
+polyveck_invntt_tomont(&h);               
+...
+polyveck_add(&w0, &w0, &h);                 
+n = polyveck_make_hint(&h, &w0, &w1);  // h = makeHint(w0,w1)
 
-Dilithium's rounding primitives all have the shape `out = round(in)` with a small, fixed set of
-output values. A skip/zero fault on one of them shifts the rounded value by a **constant additive
-correction α independent of the public per-signature background** — exactly the `T_CF` signature.
-Because the hint mechanism tolerates small perturbations of `w`, a faulted `w1`/`h` can still verify
-while encoding a linear relation on the secret; a faulted `t0`/`t1` perturbs the public key / `c·t0`
-term. This is the signing/keygen-side analogue of the inequality/polytope key recovery in
-Azevedo-Oliveira et al. *Finding a polytope*, and of the verification-side public-parameter attacks
-(ePrint 2023/1796; Bauer et al. 2025/2029).
+// decompose
+int32_t decompose(int32_t *a0, int32_t a) {
+  int32_t a1;
 
-**Target functions and faults (all `T_CF` SATISFIED with constant α):**
-
-| Function | Role | Fault | α |
-| --- | --- | --- | --- |
-| `decompose` | `w = w1·2γ2 + w0` (signing high/low bits) | `line8_opA`, `line11_opA` | 128 |
-| `poly_decompose` / `polyveck_decompose` | per-coeff / per-vector wrapper | `fnSkip decompose_line7` | — |
-| `power2round` | `t = t1·2^d + t0` (keygen) | `line3_opB/undef/zero`, `line2_undef` | 1 |
-| `make_hint` / `poly_make_hint` | hint bit `h` | `fnSkip make_hint_line9` | 95232 |
-| `polyveck_shiftl` | `t0 << d` | `fnSkip poly_shiftl_line5` | — |
-| `caddq` / `poly_caddq` | conditional `+q` (canonical form) | `fnSkip caddq` | −4190208 (= −q) |
-
-**Detection : correction test (T_CF)** (ineffective T_IF fires alongside on most):
-
-```
-// decompose/binOpFault/..._line11_opA/test_result.txt
-[+] CORRECTION hit at pos 0: s=128, alpha=128 constant across 4 public backgrounds (seeds=[0,1,2,3])
-[RESULT] correction test: SATISFIED at pos 0 (s=128, alpha=128: y1 = y2 xor alpha for all 4 swept p ...)
-
-// poly_make_hint/.../..._fnSkip_..._make_hint_line9/test_result.txt
-[+] CORRECTION hit at pos 0: s=-95232, alpha=95232 constant across 4 public backgrounds
-[RESULT] correction test: SATISFIED at pos 0 (s=-95232, alpha=95232: y1 = y2 xor alpha ...)
-
-// power2round/binOpFault/..._line3_zero/test_result.txt
-[RESULT] correction test: SATISFIED at pos 0 (s=1, alpha=1: y1 = y2 xor alpha for all 4 swept p ...)
+  a1  = (a + 127) >> 7;
+#if GAMMA2 == (Q-1)/32
+  a1  = (a1*1025 + (1 << 21)) >> 22;
+  a1 &= 15;
+#elif GAMMA2 == (Q-1)/88
+  a1  = (a1*11275 + (1 << 23)) >> 24;
+  a1 ^= ((43 - a1) >> 31) & a1;
+#endif
+  *a0  = a - a1*2*GAMMA2;            // w0 = w - wi*alpha -> fault target
+  *a0 -= (((Q-1)/2 - *a0) >> 31) & Q; 
+  return a1;
+}
 ```
 
-The `caddq` case is a pure `T_IF` hit (α = −q leaves a non-canonical negative representative that
-flows into packing) — a candidate signature-malleability/encoding issue to follow up by checking
-whether the packed signature still verifies.
+**Target function : `decompose`**
+
+| IR line | correct | effect |
+| --- | --- | --- |
+| line8 | `%sub6 = add i32 %mul5.neg, %a` | sub6 = a − a1·α |
+| line9 | `%1 = icmp sgt i32 %sub6, 4190208` | %1 = [ sub6 > (Q−1)/2 ] |
+| line10 |  `%and9.neg = select i1 %1, i32 -8380417, i32 0` | %and9.neg = 0, or -Q |
+| line11 | `%sub10 = add i32 %and9.neg, %sub6` | a0 = %and9.neg + sub6 |
+
+Fault target: line11:
+
+`%sub10 = add i32 %and9.neg, %sub`  → `%sub10 = add i32 %and9.neg, 0` 
 
 ---
 
@@ -509,17 +512,17 @@ while (t_idx < SNOVA_v * SNOVA_l * SNOVA_r) {
 
 ### Banegas & Villanueva-Polanco, *A Fault Analysis on SNOVA* (ePrint 2024/1883 / arXiv 2509.12879) :
 
-> It **value-fixes** the vinegar entries `V_i` ; as a result `T12` can be recovered by linear system on many signatures. The paper's model is **value-fixing only,** i.e fixing the vinegar values in the signature.
+> It **value-fixes** the vinegar entries `V_i` ; as a result `T12` can be recovered by linear system on many signatures. The paper's model is fixing the vinegar values in the signature.
 > 
 
 Detection: Using ineffective test, rediscovers the paper's injection point, skipping the vinegar load before adding into sign.
 
 ---
 
-## New attack : Vinegar-entropy collapse
+## New attack: Vinegar-entropy collapse
 
 ```jsx
-//vinegar sampling from sign() code
+//vinegar sampling from SNOVA sign() code
 
 shake256_init(&v_instance);
 shake_absorb(&v_instance, seed + SEED_LENGTH_PUBLIC, SEED_LENGTH_PRIVATE); //target
@@ -575,33 +578,32 @@ correctly distributed and merely stops depending on the secret.
 
 # 5. QR-UOV
 
-QR-UOV is a UOV variant over `F_q` (reference L1 set: `q = 127, L = 3, v = 156, m = 54`). A signature
-is built in `SIG_GEN` from three ingredients: the fresh **vinegar** `y` (from `Expand_y`), the **oil**
-solution `x` (from `sample_a_solution`), and the **secret** matrix `S̄′ = Sd` (from `Expand_sk`):
+In QR-UOV, a signature is built in `SIG_GEN` using: the fresh **vinegar** `y` (from `Expand_y`), the solution `x` (`sample_a_solution`), and the **secret** matrix `S̄′ = Sd` 
 
 ```c
-// src/ref/qruov.c
 static void SIG_GEN(const VECTOR_M oil, const MATRIX_VxM Sd, const VECTOR_V vineger, QRUOV_SIGNATURE sig){
+...
   for(int i=0;i<QRUOV_V;i++){              // the V-block of the signature
     Fq u[QRUOV_L]; for(j) u[j] = vineger[j][i];   // u = y[i]
     Fq t[QRUOV_L];
-    VECTOR_M_dot_VECTOR_M(oil, Sd[i], t);         // t = x · S̄′[i]      (oil · secret)
-    sig->s[i] = Fql_sub(Fq2Fql(u), Fq2Fql(t));    // s[i] = y[i] − (x·S̄′)[i]
+    VECTOR_M_dot_VECTOR_M(oil, Sd[i], t);         // t = x · Sd[i]      
+    sig->s[i] = Fql_sub(Fq2Fql(u), Fq2Fql(t));    // s[i] = y[i] − (x·Sd)[i]
   }
-  for(int i=QRUOV_V;i<QRUOV_N;i++)                // the M-block of the signature
-    sig->s[i] = Fq2Fql(oil[...]);                 // = x  (the oil part, public in σ)
+  for(int i=QRUOV_V;i<QRUOV_N;i++)                
+    sig->s[i] = Fq2Fql(oil[...]);                
 }
 ```
 
-So `s_V = y − x·S̄′`, and the oil `x` is published in the M-block of the signature — only `S̄′` and the
-per-signature vinegar `y` are secret.
+So `s_V = y − x·Sd`, and the solution `x` is published in the M-block of the signature — only `Sd` and the vinegar `y` are unknown.
 
 ---
 
-## Attack 1 — skip `x·S̄′` in `s = y − (x·S̄′)` : recover `S̄′` from `s − s′ = x·S̄′`
+## Attack 1 : Campos. “Oil, Vinegar, and Sparks: Key Recovery from {UOV} via Single EFI”
 
-**Idea.** If the `t = x·S̄′` term is dropped (or the subtraction skipped), the faulty signature carries
-`s′_V = y` instead of `s_V = y − x·S̄′`. For the same vinegar `y` (same message/nonce), differencing a
+#### Skip `x·Sd` in `s = y − (x·Sd)` : recover `Sd` from `s − s′ = x·Sd`
+
+If the `t = x·Sd` term is dropped (or the subtraction skipped), the faulty signature carries
+`s′_V = y` instead of `s_V = y − x·Sd`. For the same vinegar `y` (same message/nonce), differencing a
 correct and a faulty signature gives
 
 ```
@@ -648,6 +650,7 @@ to a solvable linear system in the oil space, leaking the key — the classic *v
 (same family as the MAYO `MAYo-or-MAY-not` / HaMAYO / "Oil, Vinegar and Sparks" entries in §1).
 
 **Target & fault** (`src/ref/qruov.c`):
+
 ```c
 static void Expand_y(const QRUOV_SEED seed_y, VECTOR_V y){
   QRUOV_PRG_CTX *ctx = PRG_init(seed_y);
